@@ -20,7 +20,16 @@ A desktop app where individuals and organisations request IT equipment and servi
 | Manager | Supplier review and approval, Inventory, Vendors |
 | Admin | Users, Departments, Vendors, Inventory, catalogue editing, user reports |
 
-## Built with
+## Tech stack
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/icons/java.svg" width="36" height="36" alt=""><br>Java</td>
+    <td align="center"><img src="docs/icons/mysql.svg" width="36" height="36" alt=""><br>MySQL</td>
+    <td align="center"><img src="docs/icons/mariadb.svg" width="36" height="36" alt=""><br>MariaDB</td>
+    <td align="center"><img src="docs/icons/apachenetbeanside.svg" width="36" height="36" alt=""><br>NetBeans</td>
+  </tr>
+</table>
 
 - Java Swing, with 17 NetBeans `.form` files (each kept next to its `.java` file)
 - JDBC with MySQL or MariaDB (21 tables)
