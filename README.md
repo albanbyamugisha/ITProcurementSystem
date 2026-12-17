@@ -34,6 +34,7 @@ A desktop app where individuals and organisations request IT equipment and servi
 - Java Swing, with 17 NetBeans `.form` files (each kept next to its `.java` file)
 - JDBC with MySQL or MariaDB (21 tables)
 - iText 5.5.5 for the PDF reports
+- DejaVu Sans font bundled for the PDFs, with its licence in `src/itprocurementsystem/resources/DejaVu-LICENSE.txt`
 - NetBeans, with the project set to JDK 26
 
 ## How to run it
